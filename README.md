@@ -1,6 +1,6 @@
-Retail Sales Batch Processing Pipeline
+# Retail Sales Batch Processing Pipeline
 
-Project Overview
+## Project Overview
 
 This project demonstrates an end-to-end batch data processing pipeline built using Python, Pandas, YAML configuration, and Shell Scripting.
 
@@ -18,10 +18,9 @@ This project addresses that challenge by implementing a batch processing pipelin
 
 ⸻
 
-Architecture Diagram
+## Architecture Diagram
 
-Add your architecture image here after uploading it to GitHub.
-
+![Architecture](drawio/retail_sales_pipeline_architecture.png.jpeg)
 ⸻
 
 Technologies Used
