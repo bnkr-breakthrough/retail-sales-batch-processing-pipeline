@@ -1,0 +1,11 @@
+raw_file: ../data/raw/superstore_sales.csv
+
+valid_file: ../data/processed/valid_sales.csv
+
+clean_file: ../data/processed/clean_sales.csv
+
+rejected_file: ../data/rejected/rejected_sales.csv
+
+log_file: ../logs/pipeline.log
+
+report_file: ../docs/validation_report.txt

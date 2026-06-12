@@ -1,0 +1,15 @@
+
+VALIDATION REPORT
+=================
+
+Total Records     : 9994
+Valid Records     : 9994
+Rejected Records  : 0
+
+Validation Rules:
+1. Sales > 0
+2. Quantity > 0
+3. Ship Date >= Order Date
+
+Generated On:
+2026-06-08 19:52:08.685363
